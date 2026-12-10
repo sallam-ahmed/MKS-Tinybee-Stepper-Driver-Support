@@ -22,17 +22,17 @@ The **5V** input (`DC - IN`) can be powered from either:
 
 | Pin | Label | Description |
 | :--- | :--- | :--- |
-| **1** | `GND` | Signal ground reference from MKS TinyBee |
-| **2** | `STP` | 3.3V `STEP` signal from MKS TinyBee axis header |
-| **3** | `DIR` | 3.3V `DIR` signal from MKS TinyBee axis header |
+| **1** | `STP` | 3.3V `STEP` signal from MKS TinyBee axis header |
+| **2** | `DIR` | 3.3V `DIR` signal from MKS TinyBee axis header |
+| **3** | `GND` | Signal ground reference from MKS TinyBee |
 
 ### 3. Driver Output (To External Stepper Driver, e.g., DM542T)
 
 | Pin | Label | Description |
 | :--- | :--- | :--- |
-| **1** | `DIR` | 5V `DIR+` output signal to the external driver |
-| **2** | `PUL` | 5V `PUL+` output signal to the external driver |
-| **3** | `GND` | Connects to `PUL-` and `DIR-` on the external driver (Common Cathode wiring) |
+| **1** | `GND` | Connects to `PUL-` and `DIR-` on the external driver (Common Cathode wiring) |
+| **2** | `DIR` | 5V `DIR+` output signal to the external driver |
+| **3** | `PUL` | 5V `PUL+` output signal to the external driver |
 
 ## Bill of Materials (BOM)
 
